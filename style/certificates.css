@@ -170,3 +170,41 @@ body {
         padding: 24px 16px;
     }
 }
+
+/* ================= BOUTON PAGE SUIVANTE ================= */
+.next-page-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #122118; /* Couleur sombre assortie à la sidebar */
+    color: #f5ebe1;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    z-index: 99;
+}
+
+.next-page-btn i {
+    font-size: 0.9rem;
+    transition: transform 0.3s ease;
+}
+
+/* Effet au survol */
+.next-page-btn:hover {
+    background-color: #233a2d;
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.next-page-btn:hover i {
+    transform: translateX(4px); /* Petit mouvement de la flèche vers la droite */
+}
