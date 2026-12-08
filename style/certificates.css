@@ -163,3 +163,29 @@ body {
         padding: 24px 16px;
     }
 }
+
+.certificate-grid a {
+    color: #1d2e25;
+    text-decoration: none;
+}
+
+.certificate-card {
+    margin: 0;
+}
+
+.certificate-card figcaption {
+    display: grid;
+    gap: 4px;
+    padding: 12px 8px 4px;
+    text-align: center;
+}
+
+.certificate-card figcaption strong {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.certificate-card figcaption :is(span, time) {
+    color: #526d59;
+    font-size: 0.875rem;
+}
