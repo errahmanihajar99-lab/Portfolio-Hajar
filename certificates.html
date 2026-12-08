@@ -3,29 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hajar Errahmani - Certificates</title>     <!-- FontAwesome pour les icônes -->
+    <title>Hajar Errahmani - Certificates</title>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@300;400;600&display=swap">
     <link rel="stylesheet" href="./style/certificates.css">
 </head>
 <body>
-    <!-- Barre de navigation latérale -->
     <aside class="sidebar">
         <div class="logo">
-            <h2>H <i class="fa-solid fa-code"></i></h2>
+            <h2>H <i class="fa-solid fa-code" aria-hidden="true"></i></h2>
         </div>
 
-        <nav class="nav-links">
-            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html"><i class="fa-regular fa-user"></i> About Me</a>
-            <a href="resume.html"><i class="fa-regular fa-file-lines"></i> Resume</a>
-            <a href="certificates.html"  class="active"><i class="fa-solid fa-award"></i> Certificates</a>
-            <a href="projects.html"><i class="fa-solid fa-code"></i> Projects</a>
-            <a href="contacts.html"><i class="fa-regular fa-envelope"></i> Contact</a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="./index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Home</a>
+            <a href="./about.html"><i class="fa-regular fa-user" aria-hidden="true"></i> About Me</a>
+            <a href="./resume.html"><i class="fa-regular fa-file-lines" aria-hidden="true"></i> Resume</a>
+            <a href="./certificates.html" class="active" aria-current="page"><i class="fa-solid fa-award" aria-hidden="true"></i> Certificates</a>
+            <a href="./projects.html"><i class="fa-solid fa-code" aria-hidden="true"></i> Projects</a>
+            <a href="./contacts.html"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Contact</a>
         </nav>
 
-        <div class="sidebar-footer">
+        <div class="sidebar-footer" aria-hidden="true">
             <i class="fa-solid fa-code"></i>
         </div>
     </aside>
@@ -34,73 +33,164 @@
         <header class="page-header">
             <h1>Certificates</h1>
         </header>
-        
-<ul class="certificate-grid">
-    <li>
-        <a href="./certificats/20261207_220826.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_220826.jpg" alt="View certificate 1">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221025.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221025.jpg" alt="View certificate 2">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221253.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221253.jpg" alt="View certificate 3" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221452.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221452.jpg" alt="View certificate 4" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221602.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221602.jpg" alt="View certificate 5" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221713.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221713.jpg" alt="View certificate 6" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_221915.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_221915.jpg" alt="View certificate 7" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222053.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222053.jpg" alt="View certificate 8" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222204%20%281%29.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222204%20%281%29.jpg" alt="View certificate 9" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222204.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222204.jpg" alt="View certificate 10" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222311.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222311.jpg" alt="View certificate 11" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222454.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222454.jpg" alt="View certificate 12" loading="lazy">
-        </a>
-    </li>
-    <li>
-        <a href="./certificats/20261207_222559.jpg" target="_blank" rel="noopener">
-            <img src="./certificats/20261207_222559.jpg" alt="View certificate 13" loading="lazy">
-        </a>
-    </li>
-</ul>    </main>
+
+        <ul class="certificate-grid">
+            <li>
+                <a href="./certificats/20261207_220826.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_220826.jpg" alt="">
+                        <figcaption>
+                            <strong>Baccalaureate in Physical Sciences</strong>
+                            <span>2017</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221025.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221025.jpg" alt="">
+                        <figcaption>
+                            <strong>Certificate 02</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221253.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221253.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 03</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221452.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221452.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 04</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221602.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221602.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 05</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221713.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221713.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 06</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_221915.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_221915.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 07</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222053.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222053.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 08</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222204%20%281%29.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222204%20%281%29.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 09</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222204.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222204.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 10</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222311.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222311.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 11</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222454.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222454.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 12</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+
+            <li>
+                <a href="./certificats/20261207_222559.jpg" target="_blank" rel="noopener">
+                    <figure class="certificate-card">
+                        <img src="./certificats/20261207_222559.jpg" alt="" loading="lazy">
+                        <figcaption>
+                            <strong>Certificate 13</strong>
+                            <span>[Date]</span>
+                        </figcaption>
+                    </figure>
+                </a>
+            </li>
+        </ul>
+    </main>
 </body>
 </html>
