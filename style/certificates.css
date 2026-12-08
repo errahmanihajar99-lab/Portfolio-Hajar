@@ -101,33 +101,39 @@ body {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     gap: 24px;
-    margin: 0;
-    padding: 0;
     list-style: none;
 }
 
-.certificate-grid a {
-    display: block;
+.certificate-card {
     padding: 12px;
     border: 1px solid #d5c9bd;
     border-radius: 14px;
     background-color: #fffaf4;
+    color: #1d2e25;
 }
 
-.certificate-grid a:hover {
-    border-color: #526d59;
-}
-
-.certificate-grid a:focus-visible {
-    outline: 3px solid #526d59;
-    outline-offset: 4px;
-}
-
-.certificate-grid img {
+.certificate-card img {
     display: block;
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: contain;
+}
+
+.certificate-card figcaption {
+    display: grid;
+    gap: 4px;
+    padding: 12px 8px 4px;
+    text-align: center;
+}
+
+.certificate-card figcaption strong {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.certificate-card figcaption :is(span, time) {
+    color: #526d59;
+    font-size: 0.875rem;
 }
 
 @media (max-width: 760px) {
@@ -138,6 +144,7 @@ body {
     .sidebar {
         position: static;
         width: 100%;
+        min-width: 0;
         height: auto;
         gap: 12px;
         padding: 16px;
@@ -162,30 +169,4 @@ body {
         margin-left: 0;
         padding: 24px 16px;
     }
-}
-
-.certificate-grid a {
-    color: #1d2e25;
-    text-decoration: none;
-}
-
-.certificate-card {
-    margin: 0;
-}
-
-.certificate-card figcaption {
-    display: grid;
-    gap: 4px;
-    padding: 12px 8px 4px;
-    text-align: center;
-}
-
-.certificate-card figcaption strong {
-    font-size: 1rem;
-    font-weight: 600;
-}
-
-.certificate-card figcaption :is(span, time) {
-    color: #526d59;
-    font-size: 0.875rem;
 }
